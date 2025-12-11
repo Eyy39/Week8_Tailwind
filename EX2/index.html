@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basis Theory - Payments & Tokenization (Tailwind Clone)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        :root {
+            --color-brand-dark: #1a1a1a;
+            --color-brand-primary: #000000;
+            --color-brand-light: #6366f1;
+            --color-brand-bg: #f8fafc;
+            --color-brand-green: #43c4ae; 
+        }
+
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    // Custom colors now reference CSS variables using the 'var' function
+                    colors: {
+                        'brand-dark': 'var(--color-brand-dark)',
+                        'brand-primary': 'var(--color-brand-primary)',
+                        'brand-light': 'var(--color-brand-light)',
+                        'brand-bg': 'var(--color-brand-bg)',
+                        'brand-green': 'var(--color-brand-green)',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-brand-dark bg-white antialiased">
+
+    <div class="flex justify-center p-4 bg-[#C1E59F]">
+        <p class="text-sm font-semibold tracking-wide text-brand-dark">
+            <a href="#">
+                Outgrew the ugly sweater…and your PSP? Upgrade your payments, not just your wardrobe.
+            </a>
+        </p>
+    </div>
+
+    <header class="sticky top-0 z-20 bg-white shadow-lg/50 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:space-x-10">
+                <a href="#" class="text-3xl font-extrabold text-brand-primary">Basis Theory</a>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark transition">Use Cases</a>
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark transition">Solutions</a>
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark transition">Why Basis Theory</a>
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark transition">Pricing</a>
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark transition">Blog</a>
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark transition">Docs</a>
+                </nav>
+                
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-base font-medium text-gray-600 hover:text-brand-dark">Sign in</a>
+                    <a href="#" class="px-5 py-2 border border-transparent rounded-lg shadow-lg text-base font-medium text-white bg-brand-primary">
+                        Get a Demo
+                    </a>
+                </div>
+            </div>
+            </div>
+    </header>
+
+    <main>
+        
+        <section class="flex justify-center items-center py-20 sm:py-32 min-h-screen">
+            <div class="max-w-7xl w-full mx-4 sm:mx-6 lg:mx-8">
+                <div class="flex flex-col lg:flex-row rounded-3xl p-8 sm:p-12 lg:p-16 overflow-hidden">
+                    
+                    <div class="flex-1 lg:pr-12 xl:pr-20 mb-10 lg:mb-0">
+                        <h1 class="mt-0 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#1f2937] leading-tight">
+                            Built to Keep Customers Transacting
+                        </h1>
+                        
+                        <p class="mt-6 max-w-xl text-lg text-gray-600">
+                            More than a token vault—Basis Theory routes, tokenizes, and optimizes your payments to drive conversion, resilience, and retention.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row mt-8 gap-x-4 gap-y-2 text-gray-500 text-sm font-medium">
+                            <p class="whitespace-nowrap">Boost authorization rates</p>
+                            <span class="hidden sm:inline-block text-gray-300">|</span>
+                            <p class="whitespace-nowrap">Reduce churn</p>
+                            <span class="hidden sm:inline-block text-gray-300">|</span>
+                            <p class="whitespace-nowrap">Route to any PSP</p>
+                        </div>
+                        
+                        <div class="mt-12 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                            <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-base font-semibold rounded-lg shadow-lg text-black bg-[#aafaec] border-2 border-brand-green hover:bg-[#6ff2dc] transition duration-150 ease-in-out">
+                                Request a Demo
+                            </a>
+                            <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-base font-semibold rounded-lg border-2 border-gray-200 text-[#1f2937] bg-white hover:border-gray-300 transition duration-150 ease-in-out">
+                                Start Implementing
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex-shrink-0 flex items-center justify-center w-full lg:w-96 xl:w-1/2">
+                        <img class="max-w-full h-auto object-contain" 
+                            src="https://framerusercontent.com/images/bYQFquIXsMFpk2fO71viBkGrZRU.png?scale-down-to=1024&lossless=1" 
+                            alt="Conceptual diagram of secure payment routing and tokenization infrastructure">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white">
+            <div class="bg-brand-dark py-12 sm:py-20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+                    
+                    <div class="lg:w-1/3 flex-shrink-0">
+                        <p class="text-xl text-gray-400 leading-relaxed">
+                            Innovative merchants work with <br><b class="text-white font-bold">the Basis Theory Payment Vault</b>
+                        </p>
+                    </div>
+                    
+                    <div class="lg:w-2/3 flex flex-wrap justify-center lg:justify-end items-center gap-x-12 gap-y-6">
+                        <span class="text-white/70 font-semibold">Pinterest</span>
+                        <span class="text-white/70 font-semibold">MoneyGram</span>
+                        <span class="text-white/70 font-semibold">Orum</span>
+                        <span class="text-white/70 font-semibold">Payabli</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-24 sm:pb-15">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-dark mb-12">
+                    Never miss a payment
+                </h2>
+                
+                <div class="flex flex-col lg:flex-row justify-between gap-5">
+                    <div class="lg:w-4/12">
+                        <p class="text-xl text-gray-600 leading-relaxed">
+                            An agnostic payment vault can slide into any payment stack without disrupting business.
+                        </p>
+                    </div>
+                    
+                    <div class="lg:w-7/12">
+                        <p class="text-lg text-gray-500 leading-relaxed">
+                            Whether a customer is renewing a subscription with a credit card or paying with <b class="font-semibold">Apple Pay</b> or <b class="font-semibold">Google Pay</b>, you can tokenize the data to make it secure and usable—while staying compliant with <b class="font-semibold">PCI</b>, <b class="font-semibold">SOC 2 Type II</b>, <b class="font-semibold">ISO 27001</b>, and <b class="font-semibold">HIPAA</b> regulations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-10 flex flex-wrap gap-x-6 gap-y-4 text-sm font-medium text-gray-600">
+                    <span class="flex items-center gap-1 text-brand-green">&#128717; <span class="text-gray-700">Ecommerce</span></span>
+                    <span class="flex items-center gap-1 text-brand-green">&#128184; <span class="text-gray-700">Subscription</span></span>
+                    <span class="flex items-center gap-1 text-brand-green">&#128187; <span class="text-gray-700">VSaaS</span></span>
+                    <span class="flex items-center gap-1 text-brand-green">&#10024; <span class="text-gray-700">Creator Economy</span></span>
+                </div>
+            </div>
+        </section>
+        <div class="border-t border-gray-200 my-8"></div>
+
+        <section class="flex justify-center py-20 sm:bg-white">
+            <div class="max-w-7xl w-full mx-4 sm:mx-6 lg:mx-8 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                
+                <div class="lg:w-1/2 text-left">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-brand-green mb-3">
+                        Ecommerce
+                    </p>
+                    
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-brand-dark leading-snug">
+                        Increase basket size and brand loyalty by combining omnichannel data into a single point of view.
+                    </h2>
+                    
+                    <ul class="mt-8 space-y-5">
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128640;</span> 
+                            <span>Improve the customer experience</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128187;</span> 
+                            <span>Condense the tech stack while adding redundancy</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128200;</span> 
+                            <span>Consolidate data from multiple brands or data sources</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-12">
+                        <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-base font-semibold rounded-lg text-white bg-brand-dark hover:bg-gray-700 transition duration-150 ease-in-out shadow-xl">
+                            Learn more
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2 relative p-4 sm:p-8 h-[450px] flex items-center justify-center">
+                    <img src="https://framerusercontent.com/images/LoJZOO6yg3i4bKcFXu4JlN9js.png?scale-down-to=1024&lossless=1" alt="component-img-2">
+                </div>
+            </div>
+        </section>
+        <section class="flex justify-center py-20 sm:bg-white">
+            <div class="max-w-7xl w-full mx-4 sm:mx-6 lg:mx-8 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="lg:w-1/2 relative p-4 sm:p-8 h-[450px] flex items-center justify-center">
+                    <img src="https://framerusercontent.com/images/LoJZOO6yg3i4bKcFXu4JlN9js.png?scale-down-to=1024&lossless=1" alt="component-img-2">
+                </div>
+                <div class="lg:w-1/2 text-left">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-brand-green mb-3">
+                        SUBSCRIPTION
+                    </p>
+                    
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-brand-dark leading-snug">
+                        Keep recurring revenue flowing with smart retries, token updates, and backup routing.
+                    </h2>
+                    
+                    <ul class="mt-8 space-y-5">
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128640;</span> 
+                            <span>Increase revenue by improving conversion and authorization rates.</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128187;</span> 
+                            <span>Smart routing to reduce churn through backup PSP.</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128200;</span> 
+                            <span>Tie billing to individual PSP. </span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-12">
+                        <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-base font-semibold rounded-lg text-white bg-brand-dark hover:bg-gray-700 transition duration-150 ease-in-out shadow-xl">
+                            Learn more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="flex justify-center py-20 sm:bg-white">
+            <div class="max-w-7xl w-full mx-4 sm:mx-6 lg:mx-8 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                
+                <div class="lg:w-1/2 text-left">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-brand-green mb-3">
+                        VERTICAL SAAS
+                    </p>
+                    
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-brand-dark leading-snug">
+                        Future-proof your platform.Let merchants bring their own PSPs—or become one yourself.
+                    </h2>
+                    
+                    <ul class="mt-8 space-y-5">
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128640;</span> 
+                            <span>Create more revenue without acquiring new customers. </span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128187;</span> 
+                            <span>Enable a merchant to bring their own PSP.</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128200;</span> 
+                            <span>Become a Payfac.</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-12">
+                        <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-base font-semibold rounded-lg text-white bg-brand-dark hover:bg-gray-700 transition duration-150 ease-in-out shadow-xl">
+                            Learn more
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2 relative p-4 sm:p-8 h-[450px] flex items-center justify-center">
+                    <img src="https://framerusercontent.com/images/LoJZOO6yg3i4bKcFXu4JlN9js.png?scale-down-to=1024&lossless=1" alt="component-img-2">
+                </div>
+            </div>
+        </section>
+        <section class="flex justify-center py-20 sm:bg-white">
+            <div class="max-w-7xl w-full mx-4 sm:mx-6 lg:mx-8 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="lg:w-1/2 relative p-4 sm:p-8 h-[450px] flex items-center justify-center">
+                    <img src="https://framerusercontent.com/images/LoJZOO6yg3i4bKcFXu4JlN9js.png?scale-down-to=1024&lossless=1" alt="component-img-2">
+                </div>
+                <div class="lg:w-1/2 text-left">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-brand-green mb-3">
+                        CREATOR ECONOMY
+                    </p>
+                    
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-brand-dark leading-snug">
+                        Add redundancy to protect against being shut down by a single PSP. 
+                    </h2>
+                    
+                    <ul class="mt-8 space-y-5">
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128640;</span> 
+                            <span>Never miss a payment.</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128187;</span> 
+                            <span>Keep conversion rates high.</span>
+                        </li>
+                        <li class="flex items-start text-lg text-gray-700">
+                            <span class="flex-shrink-0 mr-3 h-6 w-6 text-brand-green">&#128200;</span> 
+                            <span>Use customer data without the burden of protection.</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-12">
+                        <a href="#" class="inline-flex items-center justify-center px-8 py-3 text-base font-semibold rounded-lg text-white bg-brand-dark hover:bg-gray-700 transition duration-150 ease-in-out shadow-xl">
+                            Learn more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section class="bg-gray-900 py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    
+            <div class="absolute inset-0 z-0 opacity-10">
+                <div class="absolute inset-0" style="background-image: repeating-linear-gradient(45deg, rgba(255,255,255,.05), rgba(255,255,255,.05) 1px, transparent 1px, transparent 15px);"></div>
+                <div class="absolute inset-0" style="background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,.03), rgba(255,255,255,.03) 1px, transparent 1px, transparent 10px);"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto text-center relative z-10">
+                <blockquote class="text-white text-2xl sm:text-3xl lg:text-4xl font-light leading-relaxed mb-8">
+                    <p>
+                        “We needed a solution that we could <span class="font-bold text-white">implement quickly</span> and was <span class="font-bold text-white">not super operationally heavy.</span> It was clear to me that <span class="font-bold text-white">Basis Theory was what we needed</span> and I'd be hard-pressed to think there's something more relevant to what we were trying to solve—which was to <span class="font-bold text-white">maintain PCI compliance.</span>”
+                    </p>
+                </blockquote>
+
+                <div class="text-white">
+                    <p class="text-lg font-semibold mb-1">Matt Donofrio</p>
+                    <p class="text-sm text-gray-400">Head of Revenue @ Marble</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-800 pt-16 pb-20 px-4 sm:px-6 lg:px-8 border-t border-gray-700/50 max-w-6xl w-full mx-4 bg-brand-dark rounded-3xl p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
+            <div class="relative z-10 pt-16 mt-[-4rem]">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col md:flex-row items-center justify-between">
+                        
+                        <div class="md:w-1/2">
+                            <p class="text-green-400 text-xs tracking-widest uppercase font-mono mb-2">
+                                — Developer-first
+                            </p>
+                            <h2 class="text-white text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                                Implementing a payment vault
+                            </h2>
+                            <p class="text-gray-300 text-lg mb-8 max-w-md">
+                                Explore our APIs, SDKs, and docs to start building in minutes.
+                            </p>
+                            <a href="#" class="inline-flex items-center justify-center px-6 py-3 bg-green-500 text-gray-900 font-bold rounded-lg shadow-xl shadow-green-500/30 hover:bg-green-400 transition duration-300">
+                                Developer Docs <span class="ml-2">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-6">
+                    
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">Universal Form Elements</p>
+                    </div>
+                    
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2M4 13h2"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">Secure Data Vault</p>
+                    </div>
+                    
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 4v-4z"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">Network Tokens</p>
+                    </div>
+
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3v-1"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">Account Updater</p>
+                    </div>
+                    
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 11V7a4 4 0 118 0v4m-5 9h5m-5 0a2 2 0 11-4 0v-4a2 2 0 012-2h4a2 2 0 012 2v4m-2-4v4"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">3D Secure Support</p>
+                    </div>
+
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">Custom Payment Flows</p>
+                    </div>
+
+                    <div class="flex flex-col items-center p-4 bg-gray-900 border border-gray-700 rounded-xl text-center shadow-lg transition duration-300 hover:border-green-500 hover:shadow-green-500/40 cursor-pointer group">
+                        <div class="w-16 h-16 mb-3 bg-gray-800 border-2 border-green-500 rounded-lg flex items-center justify-center shadow-md shadow-green-500/30 group-hover:shadow-green-500/60 transition duration-300">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path></svg>
+                        </div>
+                        <p class="text-sm font-medium leading-snug text-gray-100">Enhanced BIN Service</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        <section class="bg-white py-20 px-6 sm:px-10 lg:px-16 text-center">
+        <div class="max-w-5xl mx-auto">
+            
+            <p class="text-sm uppercase font-semibold text-gray-500 mb-2">
+                Built for Developers, Loved by Security Teams.
+            </p>
+            <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
+                Security and privacy are built into our DNA
+            </h2>
+            <p class="text-lg text-gray-600 mb-10">
+                Our platform is engineered with a security-first mindset, ensuring that every transaction is fortified with the highest level of data protection.
+            </p>
+            <a href="#" class="inline-block px-6 py-3 bg-gray-800 text-white font-semibold rounded-lg hover:bg-gray-700 transition duration-300">
+                Learn more
+            </a>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16">
+                
+                <div class="badge-card">
+                    <div class="w-16 h-16 mb-4 rounded-xl flex items-center justify-center bg-lime-100/50">
+                        <svg class="w-10 h-10 text-lime-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <p class="text-xl font-bold text-gray-900">PCI</p>
+                    <p class="text-sm text-gray-500">LEVEL 1</p>
+                </div>
+                
+                <div class="badge-card">
+                    <div class="w-16 h-16 mb-4 rounded-xl flex items-center justify-center bg-teal-100/50">
+                        <svg class="w-10 h-10 text-teal-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <p class="text-xl font-bold text-gray-900">SOC 2</p>
+                    <p class="text-sm text-gray-500">TYPE II</p>
+                </div>
+
+                <div class="badge-card">
+                    <div class="w-16 h-16 mb-4 rounded-xl flex items-center justify-center bg-cyan-100/50">
+                        <svg class="w-10 h-10 text-cyan-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <p class="text-xl font-bold text-gray-900">HIPAA</p>
+                    <p class="text-sm text-gray-500">COMPLIANT</p>
+                </div>
+
+                <div class="badge-card">
+                    <div class="w-16 h-16 mb-4 rounded-xl flex items-center justify-center bg-violet-100/50">
+                        <svg class="w-10 h-10 text-violet-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <p class="text-xl font-bold text-gray-900">ISO</p>
+                    <p class="text-sm text-gray-500">27001</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section class="flex justify-center items-center py-16 sm:py-24">
+            <div class="max-w-6xl w-full mx-4 bg-brand-dark rounded-3xl p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
+                <div class="mb-8">
+                    <span class="text-white text-2xl font-semibold">Basis Theory</span>
+                </div>
+
+                <div class="text-start">
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-400 leading-snug">
+                        Safely <b class="text-white">collect</b> card data.
+                    </h2>
+                    
+                    <p class="mt-4 text-lg sm:text-xl text-gray-400 max-w-2xl">
+                        Jump out to an early lead. Explore, iterate, and scale regulated products faster than the competition.
+                    </p>
+                    
+                    <div class="mt-10 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-lg font-bold rounded-xl text-brand-dark bg-[#aafaec] hover:bg-[#6ff2dc] transition duration-150 ease-in-out shadow-lg">
+                            Talk to an expert →
+                        </a>
+                        <a href="#" class="inline-flex items-center justify-center px-8 py-3 bg-gray-700 text-lg font-bold rounded-xl text-white hover:bg-gray-600 transition duration-150 ease-in-out shadow-lg">
+                            Get started for free
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white pb-5">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-10">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-brand-primary">Basis Theory</h3>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 mb-4">Use Cases</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Creator Economy</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Digital Health</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">E-commerce</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Fintech</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Gaming</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Subscription Platforms</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Vertical Saas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 mb-4">Developers</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Getting Started</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Documentation</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">API Reference</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">System Status</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 mb-4">Basis Theory</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Why Basis Theory?</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Add-Ons</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Pricing</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Contact</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Security</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 mb-4">Legal</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Master Services Agreement</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Cookie Policy</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">Cookie Settings</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-500 mb-4">Compliance</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">HIPAA Compliant</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">PCI LEVEL 1</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">SOC 2 Type II</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-brand-dark">ISO 27001</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="bg-black p-4 pl-20 ">
+            <p class="text-sm text-gray-400 max-w-7xl mx-auto">&copy; 2025 Basis Theory Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
